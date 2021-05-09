@@ -10,7 +10,7 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 |  La curva de aprendizaje de node es rápida, entender el asincronismo es complicado al principio  |  No soporta más lenguajes (nodejs y TypeScript)  |
 |  La curva de aprendizaje de cypress es rápida  | No se pueden hacer pruebas para dispositivos móviles |
 |  La comunidad de cypress mantienen el proyecto estable y soporta múltiples sistemas operativos   | Siguen habiendo flaky test a pesar de las buenas prácticas, aún no ofrece total soporte para evitar esto  |
-|  Soporta no solo nodejs, también soporta TypeScript que da una mejora en el tipado y mejora la curva de aprendizaje de las persona que llegan de puro OOP   |   |
+|  Soporta no solo nodejs, también soporta TypeScript, da una mejora en el tipado y mejora la curva de aprendizaje de las persona que llegan de puro OOP   |   |
 |  PageObject es efectivo para el desacople de la vista y las pruebas, además el código de las pruebas es más diciente al tratarse de acciones en lenguaje natural |      |
 |  Al abstraer la lógica en objetos y encapsularla facilita el mantenimiento   |      |
 |  Definitivamente la velocidad mejoró porque reuse gran parte del código   |      |
