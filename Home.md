@@ -13,7 +13,7 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 |  Soporta no solo nodejs, también soporta TypeScript, da una mejora en el tipado y mejora la curva de aprendizaje de las persona que llegan de puro OOP   |   |
 |  PageObject es efectivo para el desacople de la vista y las pruebas, además el código de las pruebas es más diciente al tratarse de acciones en lenguaje natural |      |
 |  Al abstraer la lógica en objetos y encapsularla facilita el mantenimiento   |      |
-|  Definitivamente la velocidad mejoró porque reuse gran parte del código   |      |
+|  Definitivamente la velocidad mejoró porque reutilizamos gran parte del código   |      |
 
 ## Kraken
 
