@@ -1,8 +1,10 @@
+```
 En la wiki del repo se describen los pros y contras de las dos herramientas utilizadas. Los pros/contras deben ser coherentes con las características de las herramientas. [15 puntos]
+```
 
 # Pros y Contras de las Herramientas Utilizadas
 
-## Cypress
+### Cypress
 
 | Pros | Contras|
 | ---- | ---- |
@@ -15,7 +17,7 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 |  Al abstraer la lógica en objetos y encapsularla facilita el mantenimiento   |      |
 |  Definitivamente la velocidad mejoró porque reutilizamos gran parte del código   |      |
 
-## Kraken
+### Kraken
 
 | Pros | Contras|
 | ---- | ---- |
