@@ -26,3 +26,5 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 |  La configuracion de los escenarios es muy sencialla   |  Es necesario tener componentes o emuladores instalados y configurados que no son necesarios para tipos de pruebas web |
 |El resultado de reportes es muy descriptivo | Documentacion pobre en internet y su proveedor|
 |Flexibilidad al definir steps generales y personalizados| Dificil realizar debug para los escenarios fallidos|
+|Se pueden usar para pruebas de exploración y pruebas e2e| No se pueden realizar pruebas en hilo|
+|| No se pueden realizar pruebas headless|
