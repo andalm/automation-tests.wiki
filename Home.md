@@ -21,4 +21,5 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 
 | Pros | Contras|
 | ---- | ---- |
-|      |      |
+|  Se pueden reutilizar muchos componentes    |     curva de aprendizaje alta |
+|  Se pueden definir escenarios en lenguaje humano para ejecutar pruebas   |   |
