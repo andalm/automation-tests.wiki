@@ -4,6 +4,8 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 
 # Pros y Contras de las Herramientas Utilizadas
 
+## Semana 5
+
 ### Cypress
 
 | Pros | Contras|
@@ -28,3 +30,17 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 | Flexibilidad al definir steps generales y personalizados | Díficil realizar debug para los escenarios fallidos |
 | Se pueden usar para pruebas de exploración y pruebas e2e | No se pueden realizar pruebas en hilo |
 |  | No se pueden realizar pruebas headless|
+
+## Semana 6 (Pruebas de Regresión Visual)
+
+### Resemble JS
+
+| Pros | Contras|
+| ---- | ---- |
+|      |      |
+
+### Backstop JS
+
+| Pros | Contras|
+| ---- | ---- |
+|      |      |
