@@ -38,9 +38,9 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 | Pros | Contras|
 | ---- | ---- |
 |   Es posible detectar fallas comparando los flujos de diferentes versiones   |  Cuando hay contenido dinámico puede crear falsas alarmas  |
-|   Nos ayuda con flujos automatizados encontrar errores de manera automática   |  No es posible comparar ciertas secciones de aplicación, zonas no dinámicas para evitar falsas alarmas  |
+|   Nos ayuda con flujos automatizados encontrar errores de manera automática   |  No es posible comparar ciertas secciones de aplicación, por ejemplo las zonas no dinámicas, para evitar falsas alarmas  |
 |   Mejora la calidad del producto   |   Son más seguras pruebas por aserciones ya que se pueden probar secciones especificas y tiene resiliencia a contenido dinámico   |
-|  Resemble es fácil de usar e instalar  |   A pesar que cypress soporta diferentes navegadores, hay problemas con firefox y no se generaron todas las fotos   |
+|  Resemble es fácil de usar e instalar  |   A pesar de que cypress soporta diferentes navegadores, hay problemas con firefox y no se generaron todas las fotos con este navegarod   |
 |   La comunidad lo mantiene estable   |      |
 |   Usa nodejs y hace que la curva de aprendizaje sea corta   |      |
 
