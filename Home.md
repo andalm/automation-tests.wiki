@@ -48,4 +48,7 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 
 | Pros | Contras|
 | ---- | ---- |
-|      |      |
+|   Se puede identificar precisamente mediante una paleta de colores el los cambios entre las interfaces|    implica mucha configuracion manual  |
+|   Facil de instalar|    las imagenes deben de contener la misma resolucion |
+|   Comparacion detallada |   poca documentacion |
+|   software portable|   los errores que aparecen en pantalla muchas veces no son muy descriptivos |
