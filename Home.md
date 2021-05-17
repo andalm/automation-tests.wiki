@@ -48,10 +48,10 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 
 | Pros | Contras|
 | ---- | ---- |
-|   Se puede identificar precisamente mediante una paleta de colores el los cambios entre las interfaces|    implica mucha configuracion manual  |
-|   Facil de instalar|    las imagenes deben de contener la misma resolucion |
-|   Comparacion detallada |   poca documentacion |
-|   software portable|   los errores que aparecen en pantalla muchas veces no son muy descriptivos |
-||  dados los pasos para ejecutar el set de pruebas es necesario generar un error al inicio y para crear las imagenes de referencia, no contiene mucha UX |
-||Alto consumo de memoria en tiempo de ejecución|
-||No se puede definir multiples archivos para que discrimine los escenarios|
+|   Se puede identificar precisamente mediante una paleta de colores los cambios entre las interfaces |    Implica mucha configuración manual  |
+|   Fácil de instalar |   Las imágenes deben de contener la misma resolución |
+|   Comparación detallada |   Poca documentación |
+|   Software portable | Los errores que aparecen en pantalla muchas veces no son muy descriptivos |
+| Soporte para varias ventanas |  Dados los pasos para ejecutar el set de pruebas es necesario generar un error al inicio y para crear las imágenes de referencia, no contiene mucha UX |
+| | Alto consumo de memoria en tiempo de ejecución |
+|| No se puede definir múltiples archivos para que discrimine los escenario s|
