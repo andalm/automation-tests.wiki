@@ -70,7 +70,6 @@ La descripción de cómo los 120 escenarios son generados, en una entrada en la 
 
 ### Kraken
 
-
 - Datos a-priori:
 - Datos pseudo aleatorio dinámicos:
 - Datos de escenario aleatorio:
