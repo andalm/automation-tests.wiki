@@ -56,4 +56,21 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 | | Alto consumo de memoria en tiempo de ejecución |
 || No se puede definir múltiples archivos para que discrimine los escenario s|
 
+```
+La descripción de cómo los 120 escenarios son generados, en una entrada en la wiki
+```
+
 ## Semana 7 (Generación de Datos)
+
+### Cypress
+
+- Datos a-priori:
+- Datos pseudo aleatorio dinámicos:
+- Datos de escenario aleatorio:
+
+### Kraken
+
+
+- Datos a-priori:
+- Datos pseudo aleatorio dinámicos:
+- Datos de escenario aleatorio:
