@@ -55,3 +55,5 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 | Soporte para varias ventanas |  Dados los pasos para ejecutar el set de pruebas es necesario generar un error al inicio y para crear las imágenes de referencia, no contiene mucha UX |
 | | Alto consumo de memoria en tiempo de ejecución |
 || No se puede definir múltiples archivos para que discrimine los escenario s|
+
+## Semana 7 (Generación de Datos)
